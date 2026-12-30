@@ -1,6 +1,6 @@
 # DashboardFest2Fun
 
-Click here to see the app alive deployed in Railway.com: https://dashboardfest2fun-production.up.railway.app/
+The online demo on Railway is no longer available.
 
 ## Overview
 This document provides a comprehensive technical overview of the FestFunDashboard system, a full-stack web application designed for real-time event tracking and analytics with wristband-based participant monitoring. The system supports geographical visualization, zone tracking, and statistical analysis of event data stored in AWS DynamoDB. The real-data has been reduced for store-saving purposes until 336 operations.
